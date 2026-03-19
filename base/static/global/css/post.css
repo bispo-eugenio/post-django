@@ -1,0 +1,69 @@
+.post {
+    display: flex;
+    justify-content: stretch;
+    gap: 1rem;
+    width: auto;
+    /*height: auto;*/
+    max-width: 300px;
+    max-height: 250px;
+    flex-direction: column;
+    background-color: #e1e7ec;
+    padding: 1.5rem;
+    box-shadow: 2px 2px 5px #00000025;
+    border-radius: 6px;
+    box-sizing: content-box;
+    margin: 0.75rem;
+}
+
+.post:hover {
+    box-shadow: 4px 4px 8px #00000025;
+    transform: scale(1.025);
+    transition: 275ms ease-in;
+}
+
+.post__title,
+.post__content {
+    font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Oxygen,
+        Ubuntu,
+        Cantarell,
+        "Open Sans",
+        "Helvetica Neue",
+        sans-serif;
+}
+
+.post__content {
+    color: #313030;
+}
+
+.post__title {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.post__link {
+    text-decoration: none;
+}
+
+.post__link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .post {
+        width: 85%;
+        min-height: auto;
+    }
+
+    .post__content {
+        width: 100%;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}

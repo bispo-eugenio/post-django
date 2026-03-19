@@ -1,0 +1,8 @@
+{% block postblock %}
+<article class="post">
+        <a class="post__link" href="{% url "blog:post_id" post.id %}">
+            <h2 class="post__title">{{ post.title }}</h2>
+        </a>
+    <p class="post__content">{{ post.body }}</p>
+</article>
+{% endblock postblock%}

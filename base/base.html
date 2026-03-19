@@ -1,0 +1,31 @@
+{% load static %}
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        {% if title %}
+        <title>{{ title }}</title>
+        {% else %}
+        <title>Tutorial</title>
+        {% endif %}
+        <link rel="stylesheet" href="{% static 'global/css/reset.css' %}" />
+        <link rel="stylesheet" href="{% static 'global/css/index.css' %}" />
+        {% block style %}{% endblock %}
+    </head>
+
+    <body class="body-container">
+        {% include "partials/__header.html" %}
+        <main class="main-container">
+            {% if page_title %}
+            <h1 class="title">{{ page_title }}</h1>
+            {% endif %}
+            {% block post_id %}{% endblock post_id %}
+            {% block text %}{% endblock %}
+            {% block posts %}{% endblock posts %}
+            {% block home %}{% endblock home %}
+            {% block not_found %}{% endblock not_found %}
+        </main>
+        {% include "partials/__footer.html" %}
+    </body>
+</html>

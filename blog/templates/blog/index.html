@@ -1,0 +1,11 @@
+{% extends "base.html" %} {% load static %} {% block style %}
+<link rel="stylesheet" href="{% static 'blog/css/blog.css' %}" />
+{% endblock style%} {% block posts %}
+<section class="blog-container">
+    {% for post in data %}
+        {% include "partials/postblock.html" %}
+    {% empty %}
+    <h2>Não há post por hora.</h2>
+    {% endfor %}
+</section>
+{% endblock posts %} {% block text %}{% endblock text %}

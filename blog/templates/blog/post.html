@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% load static %}
+{% block style %}
+    <link rel="stylesheet" href="{% static 'blog/css/post.css' %}" />
+{% endblock style %}
+{% block post_id %}
+    <section class="post-container">
+        {% include "partials/postblock.html" %}
+    </section>
+{% endblock post_id %}
